@@ -1,0 +1,18 @@
+[
+  {
+    "user_id": 1,
+    "username": "demo_user",
+    "email": "demo@example.com",
+    "bio": "This is a demo user profile for testing purposes.",
+    "created_at": { "$date": "2023-01-01T00:00:00.000Z" },
+    "updated_at": { "$date": "2023-01-01T00:00:00.000Z" }
+  },
+  {
+    "user_id": 2,
+    "username": "test_user",
+    "email": "test@example.com",
+    "bio": "Welcome to my profile! I love coding and web development.",
+    "created_at": { "$date": "2023-01-02T00:00:00.000Z" },
+    "updated_at": { "$date": "2023-01-02T00:00:00.000Z" }
+  }
+]
